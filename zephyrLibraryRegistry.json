@@ -6,27 +6,33 @@
   "registry": [
     {
       "name": "math",
-      "link": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/math.py"
+      "version": "1.0.0",
+      "url": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/math.py"
     },
     {
       "name": "GPIO",
-      "link": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/GPIO.py"
+      "version": "1.0.0",
+      "url": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/GPIO.py"
     },
     {
       "name": "ASCII",
-      "link": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/ascii.py"
+      "version": "1.0.0",
+      "url": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/ascii.py"
     },
     {
       "name": "base",
-      "link": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/base.py"
+      "version": "1.0.0",
+      "url": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/base.py"
     },
     {
       "name": "python",
-      "link": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/python.py"
+      "version": "1.0.0",
+      "url": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/python.py"
     },
     {
       "name": "system",
-      "link": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/system.py"
+      "version": "1.0.0",
+      "url": "https://github.com/DeyanM1/ZephyrLibraries/raw/refs/heads/main/lib/system.py"
     }
   ]
 }
