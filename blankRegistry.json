@@ -1,4 +1,8 @@
 {
-  "registries": {
-  }
+  "name": "",
+  "author": "",
+  "url": "",
+  "version": "1.0.0"
+  "registry": [
+  ]
 }

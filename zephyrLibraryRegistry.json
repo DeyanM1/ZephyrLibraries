@@ -1,7 +1,8 @@
 {
   "name": "official",
   "author": "DeyanM1",
-  "link": "https://raw.githubusercontent.com/DeyanM1/ZephyrLibraries/refs/heads/main/zephyrLibraryRegistry.json",
+  "url": "https://raw.githubusercontent.com/DeyanM1/ZephyrLibraries/refs/heads/main/zephyrLibraryRegistry.json",
+  "version": "1.0.0",
   "registry": [
     {
       "name": "math",
